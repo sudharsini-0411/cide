@@ -6,7 +6,3 @@ services:
     startCommand: gunicorn app:app
 
 
-
-Requirements.txt
-flask
-gunicorn
